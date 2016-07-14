@@ -2,13 +2,11 @@ Follow these instructions:
 
 [[Common Gradle Setup]]
 
-Add the following dependency to your `build.gradle`:
+Add the following dependency to your `build.gradle`, replacing X.Y.Z by the [latest version](https://github.com/maxirosson/jdroid-java-webapp/releases/latest)
 
     dependencies {
       compile 'com.jdroidframework:jdroid-javaweb:X.Y.Z'
     }
-
-Replace all the X.Y.Z by the [latest jdroid version](https://github.com/maxirosson/jdroid/releases/latest)
 
 ## Jdroid Gradle Plugin
 
