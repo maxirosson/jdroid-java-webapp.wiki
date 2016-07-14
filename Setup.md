@@ -1,6 +1,6 @@
 Follow these instructions:
 
-[[Common Gradle Setup]]
+[Common Gradle Setup](https://github.com/maxirosson/jdroid/wiki/Common-Gradle-Setup)
 
 Add the following dependency to your `build.gradle`, replacing X.Y.Z by the [latest version](https://github.com/maxirosson/jdroid-java-webapp/releases/latest)
 
