@@ -1,18 +1,15 @@
 Follow these instructions:
 
-[Common Gradle Setup](https://github.com/maxirosson/jdroid/wiki/Common-Gradle-Setup)
+Add the following lines to your `build.gradle`, replacing X.Y.Z by the [latest version](https://github.com/maxirosson/jdroid-java-webapp/releases/latest)
 
-Add the following dependency to your `build.gradle`, replacing X.Y.Z by the [latest version](https://github.com/maxirosson/jdroid-java-webapp/releases/latest)
-
+    repositories {
+      mavenCentral()
+    }
     dependencies {
       compile 'com.jdroidframework:jdroid-java-webapp:X.Y.Z'
     }
 
 ## Jdroid Gradle Plugin
-
-If you want to use the Jdroid Gradle Plugin add the following line
-
-    apply plugin: 'com.jdroid.java.webapp'
 
 ### Versioning
 
