@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/maxirosson/jdroid/8559767e21cac3e2901fcf0c1977fe5c988044ac/jdroid-doc/diagrams/Class%20Diagram%20-%20Push%20Service.png)
+![](https://raw.githubusercontent.com/maxirosson/jdroid-java-webapp/8559767e21cac3e2901fcf0c1977fe5c988044ac/jdroid-doc/diagrams/Class%20Diagram%20-%20Push%20Service.png)
